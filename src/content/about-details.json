@@ -21,27 +21,27 @@
     "items": [
       {
         "icon": "target",
-        "title": "Engineering Maturity",
-        "description": ">15% developer productivity using AI across multiple orgs"
+        "title": "Developer Productivity",
+        "description": "2x–9x improvement with AI-assisted workflows; vPlay projected at $1M+ annual gains"
       },
       {
         "icon": "users",
         "title": "Manager Effectiveness",
-        "description": "100% effectiveness score from FY-23 to FY-26"
+        "description": "100% effectiveness score in every engagement survey, FY-23 to FY-26"
       },
       {
         "icon": "zap",
-        "title": "Exponential Growth",
-        "description": ">10M job runs in FY-23-24 with <1.5% churn rate"
+        "title": "Platform Adoption",
+        "description": "Job runs scaled from hundreds to >10M annually in FY-23-24 with <1.5% churn"
       }
     ]
   },
   "areasOfInterest": {
     "heading": "Areas of Interest",
     "items": [
-      "AI-assisted platform engineering",
-      "Autonomous infrastructure & self-healing systems",
-      "Developer experience as a competitive advantage"
+      "Leadership development and talent pipelines",
+      "Enterprise AI adoption and developer productivity",
+      "Platform engineering at scale"
     ]
   }
 }

@@ -2,15 +2,20 @@
   "heading": "Experience",
   "entries": [
     {
-      "title": "Director, Software Development",
+      "title": "Director",
       "company": "VISA",
       "period": "September 2023 – Present",
       "location": "Bengaluru, IN",
       "highlights": [
-        "Leading 18-member org (2 Managers + 16 Engineers) with >80% YoY retention rate",
-        "Portfolio of 18 microservices, frontends, and 5 libraries delivering ~$200M annual cost savings",
-        "Uplifted Gen AI competency resulting in 30% increase in developer productivity",
-        "Active mentor in VISA Bengaluru Mentorship program on Technology, Architecture & Leadership"
+        "Lead 2 engineering teams of 18 (2 Engineering Managers and 16 Engineers) building core services for VISA's internal cloud platform; 60%+ of the team has stayed 3+ years",
+        "Built leadership pipelines: staff engineers developed into people leaders, a manager advanced to Senior Manager, and 5 of 14 new college graduates became staff engineers",
+        "22 platform services supporting 10M+ infrastructure workloads annually, with orchestration, workflow, and serverless automation delivering large efficiency gains",
+        "Standardized conventions across 75%+ of services, cut defects by 90%+ across multiple services, and drove AI adoption in 50%+ of services for a five-year SaaS growth plan",
+        "Bengaluru site Generative AI core team: supported adoption across 4,000+ engineers, 150+ ideas to production in two years",
+        "Ran a five-day cloud platform workshop (80+ participants in India, 40+ in Singapore); 15+ automation ideas reached production in FY-26",
+        "Core team member scaling Tech Fusion from one department to Bengaluru, Singapore and Poland: 18 sessions a year, 350+ attendees each, 70% positive feedback",
+        "Drove 2x–9x developer productivity gains with AI-assisted workflows; launched vPlay, an AI-native developer environment projected at $1M+ annual gains",
+        "Job execution platform cut p95 job completion time by 60% and infrastructure resource use by 30%"
       ]
     },
     {
@@ -19,10 +24,10 @@
       "period": "August 2021 – August 2023",
       "location": "Bengaluru, IN",
       "highlights": [
-        "Led ~11 full-stack engineers driving design for 10+ services automating cloud infrastructure lifecycle",
-        "Boosted adoption of Job Execution Engine by 400% from FY-21 to FY-23",
-        "Reduced hotfix frequency by 45% achieving >98% success rates and >95% SLA adherence",
-        "Co-authored Intellectual Property with the team"
+        "Led ~11 engineers building cloud infrastructure automation; reallocated capacity to deliver 2 new services without added headcount",
+        "Scaled adoption of VISA's distributed Job Execution Engine 4x across engineering teams",
+        "Cut production hotfix frequency by 45%, with >98% deployment success and >95% SLA adherence",
+        "Co-authored a technical disclosure on distributed scheduling and infrastructure resource utilization"
       ]
     },
     {
@@ -31,34 +36,30 @@
       "period": "January 2019 – July 2021",
       "location": "Bengaluru, IN",
       "highlights": [
-        "Key owner of Core Platform for CloudView portal",
-        "Led VISA's hybrid cloud initiative focusing on ESB and Enterprise Gateway Automation",
-        "Introduced HTTP/2 'SPDY' streams and Server-Sent Events as alternatives to REST",
-        "Mentored junior team members in enterprise coding practices"
+        "Owned core capabilities for CloudView, VISA's infrastructure provisioning and lifecycle management portal",
+        "Led hybrid cloud automation initiatives",
+        "Improved platform communication capabilities and mentored engineers in enterprise development and architecture"
       ]
     },
     {
-      "title": "Senior SW Developer",
+      "title": "Senior Software Engineer",
       "company": "VISA",
       "period": "February 2017 – January 2019",
       "location": "Bengaluru, IN",
       "highlights": [
-        "Developed essential features for self-service cloud provisioning with Kubernetes",
-        "Enforced enterprise design patterns including Redux and RxJS",
-        "Designed enterprise rapid application framework using Node.js, Express, and TypeScript",
-        "Created in-house SPA agnostic micro-frontend framework"
+        "Built core capabilities and developer-facing interfaces for VISA's self-service cloud provisioning platform",
+        "Established UI architecture standards and frameworks that let independent teams contribute to the platform",
+        "Improved deployment reliability and velocity through scalable CI/CD pipelines"
       ]
     },
     {
-      "title": "Senior Engineer",
+      "title": "Senior Software Engineer",
       "company": "Honeywell Technology Solutions",
       "period": "December 2012 – January 2017",
       "location": "Bengaluru, IN",
       "highlights": [
-        "Wrote safety and mission critical software for Next Gen Flight Management Systems",
-        "Software powers cockpits of major aircraft from Boeing, Airbus, Dassault, and Gulfstream",
-        "Developed software tools for productivity in Avionics Software",
-        "Built asynchronous network services in C# .NET for Build Server infrastructure"
+        "Built safety- and mission-critical flight management software for aircraft from Boeing, Airbus, Dassault, and Gulfstream",
+        "Built internal tools supporting avionics engineering and certification"
       ]
     }
   ]
