@@ -5,6 +5,9 @@ export const config = {
   // Set to false to hide the form and show only contact information
   showContactForm: false,
 
+  // Whether to show the "buy me a coffee" call-to-action card in the Contact section
+  showCoffeeCta: false,
+
   // Whether to show the logo in the navigation. Controlled by env var
   // `VITE_SHOW_LOGO` (set to "true" or "false"). Defaults to true.
   showLogo:

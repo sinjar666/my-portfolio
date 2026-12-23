@@ -40,5 +40,11 @@
     "messageLabel": "Message",
     "messagePlaceholder": "Your message...",
     "submitLabel": "Send Message"
+  },
+  "cta": {
+    "heading": "Want to buy me a coffee?",
+    "description": "I'm passionate about building high-performing teams, driving technical excellence, and delivering business impact through scalable platform engineering and AI-powered infrastructure.",
+    "buttonLabel": "Let's Talk",
+    "buttonHref": "https://calendly.com/srijmukh070"
   }
 }
