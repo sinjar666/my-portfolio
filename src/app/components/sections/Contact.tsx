@@ -156,22 +156,6 @@ export function Contact() {
               </motion.div>
             )}
           </div>
-
-          {/* Additional CTA */}
-          <div className="p-8 rounded-3xl glass-card text-center">
-            <h3 className="text-2xl font-bold mb-4">{contactContent.cta.heading}</h3>
-            <p className="text-foreground mb-6 max-w-2xl mx-auto">
-              {contactContent.cta.description}
-            </p>
-            <a
-              href={contactContent.cta.buttonHref}
-              target="_blank"
-              className="inline-block px-8 py-3 rounded-full btn-primary font-medium hover:shadow-lg hover:scale-105 transition-all"
-            >
-              {contactContent.cta.buttonLabel}
-            </a>
-
-          </div>
         </motion.div>
       </div>
     </section>

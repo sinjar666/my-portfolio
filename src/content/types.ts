@@ -165,12 +165,6 @@ export type ContactContent = {
     messagePlaceholder: string;
     submitLabel: string;
   };
-  cta: {
-    heading: string;
-    description: string;
-    buttonLabel: string;
-    buttonHref: string;
-  };
 };
 
 export type FooterContent = {
