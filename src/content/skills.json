@@ -24,7 +24,11 @@
         "RAG",
         "Prompt Engineering",
         "Knowledge Graphs",
-        "Agentic Workflows"
+        "Agentic Workflows",
+        "Agentic SDLC",
+        "Human-Governed AI",
+        "Agent Evaluation",
+        "Context Engineering"
       ],
       "color": "icon-color-6"
     },
@@ -37,7 +41,9 @@
         "Kubernetes",
         "Kafka",
         "ElasticSearch",
-        "Hazelcast"
+        "Hazelcast",
+        "Active-Active Architecture",
+        "Disaster Recovery"
       ],
       "color": "icon-color-3"
     },
@@ -73,19 +79,37 @@
     {
       "icon": "database",
       "title": "Data & Storage",
-      "skills": ["MySQL", "MongoDB", "ElasticSearch", "Redis", "Data Architecture"],
+      "skills": [
+        "MySQL",
+        "MongoDB",
+        "ElasticSearch",
+        "Redis",
+        "Data Architecture"
+      ],
       "color": "icon-color-8"
     },
     {
       "icon": "globe",
       "title": "Protocols & APIs",
-      "skills": ["HTTP/REST", "HTTP/2 SPDY", "Server-Sent Events", "WebSockets", "gRPC"],
+      "skills": [
+        "HTTP/REST",
+        "HTTP/2 SPDY",
+        "Server-Sent Events",
+        "WebSockets",
+        "gRPC"
+      ],
       "color": "icon-color-5"
     },
     {
       "icon": "cpu",
       "title": "Systems & Tools",
-      "skills": ["Linux", "Qt", "Erlang", "Software Architecture", "Design Patterns"],
+      "skills": [
+        "Linux",
+        "Qt",
+        "Erlang",
+        "Software Architecture",
+        "Design Patterns"
+      ],
       "color": "icon-color-7"
     }
   ]

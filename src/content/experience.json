@@ -7,6 +7,7 @@
       "period": "September 2023 – Present",
       "location": "Bengaluru, IN",
       "highlights": [
+        "Partner with stakeholders across the US, UK, Singapore and India to align enterprise platform priorities and governance across distributed organizations",
         "Lead 2 engineering teams of 18 (2 Engineering Managers and 16 Engineers) building core services for VISA's internal cloud platform; 60%+ of the team has stayed 3+ years",
         "Built leadership pipelines: staff engineers developed into people leaders, a manager advanced to Senior Manager, and 5 of 14 new college graduates became staff engineers",
         "22 platform services supporting 10M+ infrastructure workloads annually, with orchestration, workflow, and serverless automation delivering large efficiency gains",
@@ -14,8 +15,13 @@
         "Bengaluru site Generative AI core team: supported adoption across 4,000+ engineers, 150+ ideas to production in two years",
         "Ran a five-day cloud platform workshop (80+ participants in India, 40+ in Singapore); 15+ automation ideas reached production in FY-26",
         "Core team member scaling Tech Fusion from one department to Bengaluru, Singapore and Poland: 18 sessions a year, 350+ attendees each, 70% positive feedback",
-        "Drove 2x–9x developer productivity gains with AI-assisted workflows; launched vPlay, an AI-native developer environment projected at $1M+ annual gains",
-        "Job execution platform cut p95 job completion time by 60% and infrastructure resource use by 30%"
+        "Drove agent-led inner-loop software development across 200+ engineers (AI-assisted planning, implementation, testing and verification), delivering 2x–9x developer productivity gains",
+        "Led the multi-tenant Agentic Workflow Builder: natural-language creation of enterprise workflows with human-governed execution and agent evaluation; achieved 100% convergence, >91% block recall and sub-$4 average cost per run",
+        "Leading development of an enterprise AI context hub for intelligent indexing and retrieval across agents, improving context accuracy and reducing model costs",
+        "Launched vPlay, an AI-native developer environment projected at $1M+ annual gains",
+        "Executed a zero-downtime migration from MongoDB to MySQL for a live enterprise job orchestration engine, with no parallel infrastructure or traffic disruption",
+        "Led architecture of a distributed job execution platform (active-active message queues, multi-region services, automated disaster recovery): cut p95 job completion time by 60% and infrastructure resource use by 30%",
+        "Improved infrastructure lifecycle operations: decommissioning SLAs under 6 hours for virtualized assets and under one week for physical hardware"
       ]
     },
     {
@@ -24,7 +30,7 @@
       "period": "August 2021 – August 2023",
       "location": "Bengaluru, IN",
       "highlights": [
-        "Led ~11 engineers building cloud infrastructure automation; reallocated capacity to deliver 2 new services without added headcount",
+        "Led ~11 engineers building cloud infrastructure automation and day-two lifecycle services; reallocated capacity to deliver 2 new services without added headcount",
         "Scaled adoption of VISA's distributed Job Execution Engine 4x across engineering teams",
         "Cut production hotfix frequency by 45%, with >98% deployment success and >95% SLA adherence",
         "Co-authored a technical disclosure on distributed scheduling and infrastructure resource utilization"
@@ -38,7 +44,7 @@
       "highlights": [
         "Owned core capabilities for CloudView, VISA's infrastructure provisioning and lifecycle management portal",
         "Led hybrid cloud automation initiatives",
-        "Improved platform communication capabilities and mentored engineers in enterprise development and architecture"
+        "Introduced HTTP/2 streams and Server-Sent Events for platform communication and mentored engineers in enterprise development and architecture"
       ]
     },
     {
@@ -47,8 +53,8 @@
       "period": "February 2017 – January 2019",
       "location": "Bengaluru, IN",
       "highlights": [
-        "Built core capabilities and developer-facing interfaces for VISA's self-service cloud provisioning platform",
-        "Established UI architecture standards and frameworks that let independent teams contribute to the platform",
+        "Built self-service cloud provisioning services and developer interfaces, including Kubernetes orchestration",
+        "Established reusable architecture and micro-frontend frameworks that let independent teams contribute and accelerated API development",
         "Improved deployment reliability and velocity through scalable CI/CD pipelines"
       ]
     },
@@ -58,8 +64,9 @@
       "period": "December 2012 – January 2017",
       "location": "Bengaluru, IN",
       "highlights": [
-        "Built safety- and mission-critical flight management software for aircraft from Boeing, Airbus, Dassault, and Gulfstream",
-        "Built internal tools supporting avionics engineering and certification"
+        "Built safety- and mission-critical flight management UI and display-proxy software for aircraft from Boeing, Airbus, Dassault, and Gulfstream",
+        "Built C#/.NET network services for build servers, hardware-bench builds and test rigs",
+        "Modernized avionics engineering workflows with web-based ARINC 661 tools and desktop applications for requirements management and certification reporting"
       ]
     }
   ]
