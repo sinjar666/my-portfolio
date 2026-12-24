@@ -11,7 +11,9 @@
         "Project Management",
         "Mentorship",
         "Strategic Thinking",
-        "Conflict Resolution"
+        "Conflict Resolution",
+        "Product Management",
+        "Program Delivery"
       ],
       "color": "icon-color-1"
     },
@@ -24,6 +26,7 @@
         "RAG",
         "Prompt Engineering",
         "Knowledge Graphs",
+        "Agent-Led Software Development",
         "Agentic Workflows",
         "Agentic SDLC",
         "Human-Governed AI",
